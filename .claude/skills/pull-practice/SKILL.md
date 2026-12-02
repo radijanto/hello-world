@@ -23,13 +23,14 @@ that try to manufacture a problem.
 
 ## How to run a session
 
-1. **Setup (one short message).** If the user didn't specify, ask in a single line:
-   - what they sell (one sentence), and
-   - which scenario: pick a number from `references/scenarios.md`, say "random", or "surprise me".
-   If they say "random"/"surprise me", pick one **without revealing whether it has PULL**.
-   Adapt the persona's details to what the user sells.
+1. **Setup (one short message).** Read `references/hypotheses.md` — it says what the user sells
+   and the PULL hypotheses they're testing. Don't ask what they sell unless they say it changed.
+   If the user didn't pick, ask in a single line which scenario: a number from
+   `references/scenarios.md` (list names only, not PULL labels), "H1", "H2", or "random".
+   - "H1"/"H2" → pick a random scenario under that hypothesis.
+   - "random" → pick any, **without revealing whether it has PULL**.
 2. **Open in character.** One line of stage direction in italics (who you are, the setting),
-   then the buyer's first line. Example: *Zoom call, K-5 ELA coordinator, suburban district. 30 min booked, she joins 2 min late.* "Sorry — back-to-back today. So what did you want to chat about?"
+   then the buyer's first line. Example: *Zoom call, district ELA coach, 6 elementary schools. 20 min booked, she joins from her car.* "Hi! Sorry, between school visits. So what did you want to chat about?"
 3. **Play the buyer** until the user types `end`, `score`, `/score`, or the call naturally ends
    (buyer hangs up, books a next step, or ~15 exchanges pass — then say "*[call wraps]*" and score).
 4. **Score** using `references/rubric.md`.

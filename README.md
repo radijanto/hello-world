@@ -24,5 +24,12 @@ workshops, written for teachers and instructional coaches.
 Reading Passages* with Dana Reyes on Jan 21, 2027 at 4 PM ET. Link:
 https://zoom.us/j/1234567890"
 
-Each message includes 3 subject lines, preview text, an email body, and a
-280-character version for text, social, or chat.
+Each touch is written in three mediums (by default all of them; ask for only some
+if you want, e.g. "just the DMs"):
+
+- **Email:** 3 subject lines, preview text, and the body
+- **Direct/private message:** personal, plain-text notes from you to individual members
+- **Short posts:** a Facebook group post and a Reddit post, with later touches as
+  comments on the same thread
+
+The shared guide for each medium is `workshop-outreach-campaign/references/mediums.md`.

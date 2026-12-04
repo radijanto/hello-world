@@ -1,6 +1,6 @@
 ---
 name: workshop-outreach-1-week
-description: Writes the 1-week-out reminder for an edtech non-profit workshop, aimed at teachers and instructional coaches. It re-engages them with a fresh angle and invites them to bring a colleague. Use when the user asks only for the one-week, mid-campaign, or "next week" reminder for a workshop. For the full 3-message sequence, use workshop-outreach-campaign.
+description: Writes the 1-week-out reminder for an edtech non-profit workshop, aimed at teachers and instructional coaches. It re-engages them with a fresh angle and invites them to bring a colleague. Covers email, direct/private messages, and Facebook group or Reddit posts. Use when the user asks only for the one-week, mid-campaign, or "next week" reminder for a workshop. For the full 3-message sequence, use workshop-outreach-campaign.
 ---
 
 # 1-Week Reminder (Touch 2)
@@ -23,7 +23,7 @@ its facts exactly and pick an angle it didn't use.
   your grade-level team and leave with a shared plan."
 - **Bring a lesson:** "Bring a lesson you're planning. You'll adapt it live."
 
-## Structure (email body: 100–150 words)
+## Email structure (body: 100–150 words)
 
 1. **Greeting**
 2. **"One week from today" opener (1 sentence)** that states the date
@@ -34,10 +34,23 @@ its facts exactly and pick an angle it didn't use.
 7. **Share ask:** "Forward this to a colleague or your PLC."
 8. **Sign-off**
 
-## Subject line angles (give 3, ≤ 50 characters)
+## Email subject line angles (give 3, ≤ 50 characters)
 - Time-anchored: "One week out: [Topic] with [Facilitator]"
 - Curiosity: "The [topic] question teachers keep asking"
 - Team: "Bring your team to [Topic] next [Weekday]"
 
-## Short version (≤ 280 characters)
-"Next [Weekday]!" + the fresh angle in one line + date, time, and zone + full URL.
+## Other mediums (see `../workshop-outreach-campaign/references/mediums.md`)
+
+**Direct message:** 2 variants, 30–70 words. This is a light check-in, not a
+re-pitch: "Hi [First Name]! Just checking you saw…" + the fresh angle in one line
++ date, time, and zone + the URL on its own line + an easy out ("No worries if
+the timing doesn't work!"). If the user already DM'd this person at touch 1,
+write it as a follow-up in the same thread.
+
+**Facebook group:** give both options and recommend one.
+- **Bump comment on the original post** (20–50 words), e.g. "One week away! 🎉 [fresh angle]."
+  This is best if the original post got engagement.
+- **New short post** (50–100 words) that leads with the fresh angle as the hook
+
+**Reddit:** skip by default (see the medium guide). If asked, write a comment in
+the original thread with the fresh angle. Don't write a new post.

@@ -1,6 +1,6 @@
 ---
 name: workshop-outreach-campaign
-description: Drafts the full outreach sequence for an upcoming edtech non-profit workshop aimed at teachers and instructional coaches — a 2-week announcement, a 1-week reminder, and a 1-day-before reminder — from the topic, facilitator, date/time, and meeting link. Use whenever the user wants workshop promotion, invitation, reminder, or outreach messages (email, newsletter, text, or social) for educators, or says things like "draft outreach for our next workshop" or "write the reminders for the session on X".
+description: Drafts the full outreach sequence for an upcoming edtech non-profit workshop aimed at teachers and instructional coaches — a 2-week announcement, a 1-week reminder, and a 1-day-before reminder — in three mediums (email, direct/private messages from the user to members, and short posts for Facebook groups or Reddit) from the topic, facilitator, date/time, and meeting link. Use whenever the user wants workshop promotion, invitation, reminder, or outreach messages for educators in any of those mediums, or says things like "draft outreach for our next workshop", "write a DM inviting members to the session on X", or "write a Facebook/Reddit post for the workshop".
 ---
 
 # Workshop Outreach Campaign
@@ -15,8 +15,8 @@ non-profit.
 | 2. Reminder | 7 days before | Re-engage with a fresh angle; invite them to bring a colleague | `../workshop-outreach-1-week/SKILL.md` |
 | 3. Final reminder | 1 day before | Logistics: when, where, link, what to bring | `../workshop-outreach-1-day/SKILL.md` |
 
-Read `references/audience-and-voice.md` before drafting. It applies to all three
-touches. Read each touch's SKILL.md for its specific structure and length. See
+Read `references/audience-and-voice.md` and `references/mediums.md` before
+drafting. They apply to all three touches. Read each touch's SKILL.md for its specific structure and length. See
 `references/example-campaign.md` for a complete worked example.
 
 ## Step 1 — Collect inputs
@@ -42,8 +42,11 @@ and don't hold up the draft:
 - PD hours, CEUs, or a certificate of attendance (never invent these)
 - Whether a recording will be shared (never promise one unless told)
 - Registration link if it is separate from the meeting link
-- Channel(s): email is the default; also produce the short version for text,
-  social, or community chat (see Step 3)
+- **Mediums:** which of `email`, `dm` (direct/private message from the user),
+  `facebook` (group post), and `reddit` (post). **Default: all of them.** If the
+  user names only some (for example, "just DMs"), produce only those.
+- Subreddit or Facebook group names, if posting there (so the post fits that community)
+- Organization's one-line description (needed for Reddit's disclosure line)
 
 ## Step 2 — Work out the send schedule
 
@@ -65,15 +68,18 @@ Include the schedule at the top of the output. Mention that school holidays and
 breaks (winter break, spring break, state testing windows) may affect
 open rates, and ask about them if the date is close to one.
 
-## Step 3 — Draft the three messages
+## Step 3 — Draft the three touches in each medium
 
-For each touch, follow its SKILL.md and produce:
+For each touch, follow its SKILL.md and `references/mediums.md`, and produce the
+requested mediums:
 
-1. **Send date**
-2. **Subject line**: 3 options, ≤ 50 characters each
-3. **Preview text**: ≤ 90 characters; it continues the subject line and does not repeat it
-4. **Email body**
-5. **Short version**: ≤ 280 characters, for text, social, Slack, Teams, or WhatsApp community channels
+- **Email:** 3 subject lines (≤ 50 characters each), preview text (≤ 90
+  characters, continuing the subject rather than repeating it), and the body
+- **Direct message:** 2 variants (warmer and brief), plain text, written in
+  first person from the user
+- **Facebook group:** the post (or, for later touches, a bump comment), plus an optional image idea
+- **Reddit:** 2–3 title options and a Markdown body at touch 1, and a short
+  thread comment or edit at touch 3. Skip touch 2 unless asked.
 
 Keep facts identical across all three (title, facilitator spelling, date, time,
 zone, link). Make each touch add something new. Don't repeat the announcement
@@ -88,15 +94,22 @@ Run through `references/checklist.md` and fix anything that fails. Then return:
 (table from the script, plus any flags)
 
 ## Touch 1 — 2 weeks out · <date>
-...
+### Email
+### Direct message
+### Facebook group post
+### Reddit post
 ## Touch 2 — 1 week out · <date>
-...
+(same medium subsections)
 ## Touch 3 — 1 day before · <date>
-...
+(same medium subsections)
+
+## Posting notes
+(group or subreddit rules reminder, pin suggestion, who should get the 1-day DM)
 
 ## Placeholders to fill
 (bulleted list of every [placeholder] left in the drafts, or "None")
 ```
 
 Save the output to a file only if the user asks. Otherwise return it inline so
-they can paste it into their email tool.
+they can paste it into their email tool, chat app, or group. Put DM and post
+text in plain code blocks so they copy cleanly without markdown formatting.

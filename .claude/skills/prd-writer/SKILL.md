@@ -1,6 +1,6 @@
 ---
 name: prd-writer
-description: Write a short, concise Product Requirements Document (PRD) with a TL;DR, user stories ("As a [user], I want to [task], so that [value]"), literal functional requirements, linked non-functional requirements, and the analytics events to create. Flags features that are too complex. Use when the user asks for a PRD, product spec, feature requirements, or requirements doc.
+description: Write a short, concise Product Requirements Document (PRD) with a TL;DR, user stories ("As a [user], I want to [task], so that [value]"), literal functional requirements, linked non-functional requirements, the analytics events to create, and automatable unit tests that verify each requirement. Flags features that are too complex. Use when the user asks for a PRD, product spec, feature requirements, or requirements doc.
 ---
 
 # PRD Writer
@@ -30,6 +30,7 @@ If flagged, put the warning block at the very top of the PRD AND tell the user d
 - One behavior per requirement, each independently testable. Use "must". No "should", "may", "etc.", "user-friendly", "fast", or other vague terms.
 - **Every non-functional requirement links to the FR(s) it constrains** and has a measurable threshold (e.g., "p95 latency < 300 ms", "WCAG 2.1 AA", "works offline for 24 h").
 - **Events:** list each analytics event to create, in `object_action` snake_case (e.g., `invoice_downloaded`), with its trigger and properties. Link each to the FR that fires it.
+- **Unit tests:** write at least one automatable test per FR, and one per NFR or event where it can be checked in an automated test (e.g., a latency budget in a perf test, an event fired with the right properties). Each test names the requirement it verifies and states Given/When/Then with concrete inputs and expected outputs, so it can be turned directly into test code with no judgment calls. Cover the main edge case of each FR (empty, invalid, boundary, unauthorized). If something can't be automated, say why under Assumptions & open questions instead of adding a manual test.
 - **User stories** strictly follow: "As a [user], I want to [task], so that [value]." One per distinct user goal.
 - Keep the whole PRD to roughly one page. Prefer tables and bullets over prose.
 
@@ -63,6 +64,13 @@ If flagged, put the warning block at the very top of the PRD AND tell the user d
 | Event name | Fired when | Properties | FR |
 |------------|-----------|------------|----|
 | `<object_action>` | <exact trigger> | `<prop>`: <type> — <meaning> | FR-1 |
+
+## Unit tests
+| ID | Verifies | Given | When | Then |
+|----|----------|-------|------|------|
+| UT-1 | FR-1 | <concrete starting state/input> | <action> | <exact expected output/state> |
+| UT-2 | FR-1 (edge) | ... | ... | ... |
+| UT-3 | EV `<object_action>` | ... | ... | Event fired once with `<prop>` = <value> |
 
 ## Out of scope
 - <What this PRD explicitly does not cover.>
